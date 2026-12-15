@@ -1,4 +1,5 @@
 import Button from "./Button";
+import heroImage from "../../assets/images/hero-learning.png";
 
 export default function Hero({
   label,
@@ -41,9 +42,9 @@ export default function Hero({
 
         {/* Hero Image */}
         <img
-          src={image}
+          src={heroImage}
           alt="Karyawan mengikuti pelatihan"
-          className="mx-auto w-full max-w-md rounded-xl"
+          className="mx-auto max-h-80 w-3/4 object-cover"
         />
 
       </div>

@@ -2,7 +2,7 @@
 
 Aplikasi frontend LMS berbasis React yang terhubung dengan Dummy JSON API.
 
-**Live demo vercel:** 
+**Live demo vercel:** https://lms-react-styling-vercel.vercel.app/
 **Repository:** https://github.com/bramantioghany/lms-react-styling-vercel
 
 ## Fitur Utama

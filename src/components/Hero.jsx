@@ -1,5 +1,5 @@
 import Button from "./Button";
-import heroImage from "../../assets/images/hero-learning.png";
+import heroImage from "../../assets/images/hero-learning.webp";
 
 export default function Hero({
   label,
@@ -44,7 +44,10 @@ export default function Hero({
         <img
           src={heroImage}
           alt="Karyawan mengikuti pelatihan"
-          className="mx-auto max-h-80 w-3/4 object-cover"
+          width="600"
+          height="400"
+          fetchPriority="high"
+          decoding="async"
         />
 
       </div>
